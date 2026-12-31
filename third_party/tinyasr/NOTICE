@@ -1,0 +1,9 @@
+TinyASR
+https://github.com/dkaraush/tinyasr
+https://huggingface.co/TelegramMessenger/TinyASR
+
+Licensed under the Apache License, Version 2.0.
+The WASM binaries in public/wasm are unmodified copies of the prebuilt web build.
+
+Silero VAD is MIT licensed: https://github.com/snakers4/silero-vad
+Training data is primarily YODAS v3, CC BY 3.0.

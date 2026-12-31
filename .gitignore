@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/models/*.gz
+public/models/*.tzf
+public/models/*.onnx
+public/models/*.bin
+public/models/*.tpar
+.DS_Store
