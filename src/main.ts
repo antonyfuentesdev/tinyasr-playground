@@ -123,7 +123,7 @@ app.innerHTML = `
       <div class="history" id="history"></div>
     </section>
 
-    <p class="note">TinyASR library and weights are Apache-2.0. Silero VAD is MIT. Training audio is mostly YODAS v3 (CC BY 3.0). The Spanish sample is a Lingua Libre recording (CC BY-SA). <a href="https://github.com/dkaraush/tinyasr">tinyasr</a> · <a href="https://huggingface.co/TelegramMessenger/TinyASR">weights</a></p>
+    <p class="note">TinyASR library and weights are Apache-2.0. Silero VAD is MIT. Training audio is mostly YODAS v3 (CC BY 3.0). The Spanish sample is a Lingua Libre recording (CC BY-SA). <a href="https://github.com/dkaraush/tinyasr">tinyasr</a> · <a href="https://huggingface.co/TelegramMessenger/TinyASR">weights</a> · <a href="https://github.com/antonyfuentesdev/tinyasr-playground">GitHub</a></p>
   </main>
 `;
 

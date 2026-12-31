@@ -6,3 +6,6 @@ public/models/*.onnx
 public/models/*.bin
 public/models/*.tpar
 .DS_Store
+.env
+.env.*
+!.env.example
